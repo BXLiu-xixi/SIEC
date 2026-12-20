@@ -1,6 +1,6 @@
 # Seamless Interaction Eye Contact (SIEC)
 
-Data for **Benchmarking and Unsupervised Adaptive Detection of Eye Contact in the Seamless Interaction Dataset** by Bingxin Liu, Yu-Yue Guo, Haibin Cai and Jianyuan Sun.
+Data for **Benchmarking and Unsupervised Adaptive Detection of Eye Contact in the Seamless Interaction Dataset**
 
 SIEC adds frame-level eye contact annotations to 65 naturalistic recordings from site V00 in the validation split of the [Seamless Interaction Dataset](https://arxiv.org/abs/2506.22554). A positive label means the visible participant appears to look towards their off-screen conversational partner. The camera view does not establish mutual eye contact.
 
